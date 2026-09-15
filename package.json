@@ -9,11 +9,11 @@
     "preview": "astro preview"
   },
   "devDependencies": {
-    "astro": "^5.0.2",
+    "astro": "^7.2.8",
     "prettier-plugin-astro": "^0.14.0",
     "typescript": "^5.4.4"
   },
   "dependencies": {
-    "cypress": "^13.7.3"
+    "cypress": "^16.1.0"
   }
 }
